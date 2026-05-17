@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Laboratory 7</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+    background-color: #180A20;
+    margin: 0;
+}
+
+
+.head{
+    text-align: center;
+    background-color: #3c1d64;
+    padding: 10px;
+}
+
+.head ul{
+    padding: 0;
+    margin: 0;
+    height:50px;
+    margin-top: 50px;
+}
+
+.head li{
+    display: inline;
+    font-size: 20px;
+ }
+
+.head li a{
+    color: rgb(0, 0, 0);
+    margin: 20px;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+
+.characters{
+    display: flex;
+}
+
+
+.box{
+    height: 120vh;
+    border: 2px solid rgb(0, 0, 0);
+    width: 200px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #522b86;
+}
+
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px;
+}
+
+.main{
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+    background-color: #AC8AE1;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+
+.class1{
+    background-color: #D67DD1;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+
+.class1 ul{
+    padding: 0;
+    margin: 0;
+    display: flex;              
+    justify-content: center;    
+    gap: 20px;                  
+}
+
+.class1 li{
+    display: inline-block;
+    padding: 15px 25px;
+    font-size: 18px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: #F5AED2;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.class1 li img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 10px ;
+}
+
+.class2{
+    background-color: #B752B8;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 10px; 
+}
+
+
+.class2 ul{
+    padding: 0;
+    margin: 0;
+    display: flex;              
+    justify-content: center;    
+    gap: 20px;
+    margin-top: 10px;                  
+}
+
+.class2 li{
+    display: inline-block;
+    padding: 15px 25px;
+    font-size: 18px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: #F5AED2;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    margin-top: 10px; 
+}
+.class2 li img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 10px ;
+}
+
+.class3{
+    background-color: #7D2E67;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 10px; 
+}
+
+
+.class3 ul{
+    padding: 0;
+    margin: 0;
+    display: flex;              
+    justify-content: center;    
+    gap: 20px;
+    margin-top: 10px;                  
+}
+
+.class3 li{
+    display: inline-block;
+    padding: 15px 25px;
+    font-size: 18px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: #F5AED2;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    margin-top: 10px; 
+}
+.class3 li img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 10px ;
+}
+
+
+@media screen and (max-width: 480px){
+
+    .characters{
+        flex-direction: column;
+    }
+
+    .class1 ul,
+    .class2 ul,
+    .class3 ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box{
+        width: auto;
+        height: auto;
+    }
+
+    .class1 li img,
+    .class2 li img,
+    .class3 li img{
+        width: 150px;
+        height: 150px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="head">
+        <ul>
+            <li><a href="Homepage.html">Welcome to VALORANT</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="characters">
+    <div class="box">ROLE</div>
+
+    <div class="hero">
+        <div class="main">AGENT</div>
+
+        <div class="class1">
+            <ul>
+                <li><img src="https://i.pinimg.com/736x/5b/2d/a0/5b2da02d3328c358e08b7aa04c49a4c7.jpg">CLOVE</li>
+                <li><img src="https://i.pinimg.com/736x/e0/36/36/e03636a7371752afe96ca224668b7a46.jpg">ASTRA</li>
+                <li><img src="https://i.pinimg.com/736x/f6/9b/21/f69b214f0118905b7022ee8ec91a455e.jpg">REYNA</li>
+            </ul>
+        </div>
+
+        <div class="class2">
+            <ul>
+                <li><img src="https://i.pinimg.com/736x/d1/a6/34/d1a634aa25a8853bd34608b6477e6d9e.jpg">VIPER</li>
+                <li><img src="https://i.pinimg.com/736x/09/44/a4/0944a4252b9097646ce8d840a44f3e1b.jpg">SKYE</li>
+                <li><img src="https://i.pinimg.com/736x/56/d1/7f/56d17f8371c5a8e26db76c1e27e26d56.jpg">SAGE</li>
+            </ul>
+        </div>
+
+        <div class="class3">
+            <ul>
+                <li><img src="https://i.pinimg.com/1200x/28/55/6c/28556cf55d82fd3bd5c2d554e8b373de.jpg">NEON</li>
+                <li><img src="https://i.pinimg.com/736x/c7/77/49/c7774972c3bb46160dd00c24c373090f.jpg">SOVA</li>
+                <li><img src="https://i.pinimg.com/736x/59/f8/86/59f886f0dcf856b2e98eb88c6f4fe661.jpg">YORU</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
